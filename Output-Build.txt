@@ -1,0 +1,6 @@
+﻿21:56:20:410	Build started at 09:56 م...
+21:56:20:500	1>------ Build started: Project: prop, Configuration: Debug Any CPU ------
+21:56:20:663	1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+21:56:22:482	1>  prop -> C:\Users\ENG_SALAH\source\repos\prop\prop\bin\Debug\net10.0\prop.dll
+21:56:22:518	========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+21:56:22:518	========== Build completed at 09:56 م and took 02.204 seconds ==========
